@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130_annex1~b6c13f80d5.en.pdf",
+    "title": "Introductory statement in three charts",
+    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130_annex1~b6c13f80d5.en.pdf",
+    "published": "2026-11-30",
+    "speaker": null,
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 1,
+    "confidence": "medium",
+    "is_monetary_policy": true,
+    "summary": "ECB President's introductory statement to the European Parliament's ECON committee highlights that euro area growth in 2026 is tracking above September projections, aided by AI-driven demand, though downside risks persist. Headline inflation has risen to 4.0% in October, driven by an energy shock from Middle East conflict, with energy inflation at 21.0%, while core inflation edged up to 2.6%. The ECB kept rates unchanged in October and reaffirmed a data-dependent, meeting-by-meeting approach with no pre-commitment to a rate path.",
+    "stance_rationale": "The statement is broadly neutral-to-slightly hawkish: rates were held unchanged, inflation is running above target and rising due to an energy shock, and wages are described as not yet materially responding\u2014suggesting vigilance without an explicit easing bias. The emphasis on a 'measured approach' and data-dependency, combined with elevated inflation, tilts the stance marginally hawkish.",
+    "key_quotes": [
+      "A measured approach to policy decisions remains appropriate but uncertainty is elevated.",
+      "We will continue to follow a data-dependent and meeting-by-meeting approach to determining the appropriate monetary policy stance."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

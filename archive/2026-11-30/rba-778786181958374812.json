@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
+    "title": "Operational Risk and Financial Stability",
+    "url": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
+    "published": "2026-11-30",
+    "speaker": "Clare Noone",
+    "bank": "Reserve Bank of Australia",
+    "region": "Australia",
+    "source": "rba",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Clare Noone, Deputy Head of Financial Stability at the RBA, delivered a speech on operational risk and its implications for financial stability. The speech examined why operational risk is growing, how operational disruptions could generate or amplify financial stress, and how the policy approach needs to adapt. It covered topics including cyber threats, technology transformation, concentration in service providers, and the need for multi-layered coordination across regulators and industry.",
+    "stance_rationale": "This speech is focused entirely on operational risk, financial system resilience, and regulatory coordination\u2014not on monetary policy, interest rates, or the RBA's policy stance. It is not a monetary policy communication and receives a score of 0 by default.",
+    "key_quotes": [
+      "Operational resilience is an increasingly important challenge facing the Australian financial system",
+      "No single institution, regulator or policy tool can address operational risk on its own."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bankofengland.co.uk/speech/2026/november/matt-roberts-sklar-speech-at-the-icma-secondary-market-forum",
+    "title": "Money markets matter: a bond market perspective \u2212 speech by Matt Roberts-Sklar",
+    "url": "https://www.bankofengland.co.uk/speech/2026/november/matt-roberts-sklar-speech-at-the-icma-secondary-market-forum",
+    "published": "2026-11-30",
+    "speaker": null,
+    "bank": "Bank of England",
+    "region": "UK",
+    "source": "boe",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Matt Roberts-Sklar, Head of Sterling Markets at the Bank of England, spoke at the ICMA Secondary Market Forum about the importance of money markets for bond market liquidity and resilience. Drawing on Perry Mehrling's 'Money View,' he outlined the Bank's repo-led, demand-driven balance sheet transition and discussed how central bank operations, dealer intermediation, and private market discipline interact to support financial stability. The speech does not address the monetary policy rate stance, inflation, or the economic outlook.",
+    "stance_rationale": "This speech is focused on market structure, the Bank's balance sheet operations, and gilt repo market resilience rather than the monetary policy rate-setting stance. It contains no signals about the direction of Bank Rate or future policy tightening or easing.",
+    "key_quotes": [
+      "For a central bank, the very start of the monetary policy transmission mechanism happens in money markets. We pay Bank Rate on reserves, and this influences very short-term money market rates.",
+      "We will keep strengthening gilt repo resilience and keep learning by doing. But resilience is shared."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
