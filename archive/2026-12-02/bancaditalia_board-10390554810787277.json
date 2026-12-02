@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bancaditalia.it/pubblicazioni/interventi-direttorio/int-dir-2026/20261201-trequattrini/index.html",
+    "title": "Competenze, pensiero critico e tutela della privacy nella finanza digitale",
+    "url": "https://www.bancaditalia.it/pubblicazioni/interventi-direttorio/int-dir-2026/20261201-trequattrini/index.html",
+    "published": "2026-12-01",
+    "speaker": "Gian Luca Trequattrini",
+    "bank": "Banca d'Italia",
+    "region": "Europe",
+    "source": "bancaditalia_board",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "This speech by Banca d'Italia's Gian Luca Trequattrini focuses on financial literacy, digital finance, artificial intelligence risks, and data privacy for retail investors in Italy. It addresses the growing gap between the sophistication of digital financial products and consumers' ability to understand them, calling for systemic investment in financial education. The speech makes no reference to monetary policy, interest rates, inflation, or the policy stance of the central bank.",
+    "stance_rationale": "The speech is entirely focused on consumer financial education, digital literacy, AI risks, and privacy regulation\u2014not monetary policy. A score of 0 and is_monetary_policy=false are appropriate.",
+    "key_quotes": [
+      "La cultura finanziaria, in questo scenario, non \u00e8 pi\u00f9 soltanto una competenza individuale utile: \u00e8 un bene pubblico la cui diffusione determina la qualit\u00e0 complessiva della nostra democrazia economica.",
+      "Il risparmiatore che si affida interamente all'algoritmo senza comprenderlo non \u00e8 libero, \u00e8 dipendente."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

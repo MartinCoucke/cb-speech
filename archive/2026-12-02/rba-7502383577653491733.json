@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.rba.gov.au/speeches/2026/sp-gov-2026-12-01.html",
+    "title": "Fireside Chat at the Australian Business Economists (ABE) Annual Dinner",
+    "url": "https://www.rba.gov.au/speeches/2026/sp-gov-2026-12-01.html",
+    "published": "2026-12-01",
+    "speaker": "Michele Bullock",
+    "bank": "Reserve Bank of Australia",
+    "region": "Australia",
+    "source": "rba",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 3,
+    "confidence": "high",
+    "is_monetary_policy": true,
+    "summary": "Governor Bullock described a scenario where the RBA has raised rates 125 basis points (50bp above pre-easing levels) in response to resurgent inflation exacerbated by a Middle East supply shock, with inflation still uncomfortably high and above target. She emphasized that inflation remains the primary concern, that the RBA is 'restrictive' but must stay agile, and that further hikes cannot be ruled out if inflation does not decline. Recession is not the central case, but growth is expected to slow significantly.",
+    "stance_rationale": "Bullock's remarks are moderately hawkish: she stressed that inflation is the dominant risk, defended the tightening cycle, flagged concerns about inflation expectations becoming entrenched, and refused to rule out further hikes, while acknowledging downside risks from housing and unemployment warrant vigilance.",
+    "key_quotes": [
+      "We now have raised interest rates 125 basis points, so we are 50 basis points above where we started before we started lowering in 2025. We think we're restrictive, but there's a lot of unknowns out there.",
+      "If we still think that there are inflationary pressures and inflation is still remaining high, then we're going to have to ensure that we're restrictive enough to bring that down and that may well mean that the unemployment rate has to increase more."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

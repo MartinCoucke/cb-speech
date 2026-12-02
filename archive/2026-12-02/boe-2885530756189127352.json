@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference",
+    "title": "Sparks catching and damp squibs: where could we be really wrong? \u2013 speech by Sarah Breeden",
+    "url": "https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference",
+    "published": "2026-12-01",
+    "speaker": null,
+    "bank": "Bank of England",
+    "region": "UK",
+    "source": "boe",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 2,
+    "confidence": "medium",
+    "is_monetary_policy": true,
+    "summary": "Deputy Governor Sarah Breeden explores three key risks that could cause the MPC to materially misjudge the inflation outlook: the cumulative impact of repeated supply shocks on resilience and expectations, uncertainty around labour market slack and potential non-linear wage/price dynamics, and uncertainty about the neutral rate (r*) in an AI-driven economy. She frames the speech around scenario analysis and the importance of monitoring leading indicators rather than relying solely on central forecasts. She concludes that while second-round effects from the energy shock have not yet materialized, the case for a further Bank Rate increase at December's meeting is 'in play but not assured.'",
+    "stance_rationale": "Breeden's overall tone is cautiously hawkish: she explicitly voted to raise Bank Rate in November citing early-action logic around inflation expectations, identifies upside risks as deserving vigilance, and keeps a December hike on the table. However, she also stresses two-sided uncertainty and notes that evidence on second-round effects remains mixed, preventing a strongly hawkish reading.",
+    "key_quotes": [
+      "This has an important implication for how we approach our monetary policy decisions. There is value in responding early when repeated inflation misses risk causing inflation expectations to drift, even when confidence in the monetary policy framework remains intact. Indeed, this was a factor in my own decision to vote to raise Bank Rate in November.",
+      "For now, the case for a further increase in Bank Rate is in play but not assured."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
