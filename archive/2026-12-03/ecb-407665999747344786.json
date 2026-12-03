@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2_annex~9c4086a2d3.en.pdf",
+    "title": "Slides",
+    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2_annex~9c4086a2d3.en.pdf",
+    "published": "2026-12-02",
+    "speaker": null,
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "ECB Vice-President Boris Vuj\u010di\u0107 presented slides at the ECB Conference on Financial Stability and Macroprudential Policy 2026, focusing on the ECB's macroprudential framework, capital buffer strategies, borrower-based measures, and financial stability risks. The presentation covered topics including cooperation with national authorities, the importance of releasable buffers, stretched asset valuations, and bank-NBFI linkages. No monetary policy rate guidance or easing/tightening bias was expressed.",
+    "stance_rationale": "The speech is entirely focused on macroprudential and financial stability policy rather than monetary policy, with no discussion of interest rates, inflation, or the ECB's rate path.",
+    "key_quotes": [
+      "Building buffers is cheap in good times, releasing them pays off in bad times",
+      "Need to develop a comprehensive macroprudential framework for non-banks"
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+    "title": "Effective macroprudential policy in an uncertain world",
+    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+    "published": "2026-12-02",
+    "speaker": "Boris Vuj\u010di\u0107",
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "ECB Vice-President Boris Vuj\u010di\u0107 delivered a speech at the ECB Conference on Financial Stability and Macroprudential Policy, focusing on lessons from over a decade of macroprudential experience, including capital-based and borrower-based measures. He advocated for building releasable capital buffers in good times to release during crises, and highlighted elevated financial stability risks including stretched AI-asset valuations, fiscal vulnerabilities, and geopolitical uncertainty. The speech is primarily about macroprudential and financial stability policy rather than monetary policy (interest rates, inflation targeting, or the monetary policy stance).",
+    "stance_rationale": "This speech is entirely focused on macroprudential policy frameworks, capital buffer design, and borrower-based measures, with no discussion of interest rates, inflation, or the ECB's monetary policy stance. It is therefore not a monetary policy speech and receives a score of 0.",
+    "key_quotes": [
+      "My main message today is that, in the current environment, a robust macroprudential strategy requires us to build and maintain adequate macroprudential buffers.",
+      "The banking sector is strong and robust, but financial stability risks remain elevated. They stem, among other things, from stretched valuations and the risk of sudden repricing of AI-related assets, growing fiscal vulnerabilities and persistent geopolitical uncertainty."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

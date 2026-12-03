@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+    "title": "The euro yield curve: 2026 versus 2019",
+    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+    "published": "2026-12-02",
+    "speaker": "Philip R. Lane",
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "medium",
+    "is_monetary_policy": true,
+    "summary": "Philip Lane's speech at Frankfurt School of Finance & Management provides a detailed academic analysis of the euro yield curve, comparing the 2019 and 2026 environments. He examines how yield curve components\u2014expected short rates, term premia, inflation expectations, and real rates\u2014have evolved across different episodes, including the pandemic, the 2022-2023 hiking cycle, and the post-2024 rise in long-term rates. The speech diagnoses the recent rise in long-term yields as driven primarily by a higher real term premium and medium-term energy shock dynamics, rather than de-anchoring of inflation expectations.",
+    "stance_rationale": "The speech is analytically balanced, neither signaling imminent easing nor tightening; it emphasizes data dependency and that policy implications of higher yields depend on their underlying drivers and persistence. Lane notes tighter financial conditions from higher long-term yields but frames this as a diagnostic exercise rather than a commitment to any particular policy direction.",
+    "key_quotes": [
+      "The marked rise in long-term nominal yields across advanced economies since 2024 has both a medium-term and a far-forward component... The far-forward component does not appear to reflect a de-anchoring of inflation expectations and mainly reflects a higher term premium.",
+      "Their implications for policy depend on their persistence and their effect on the medium-term inflation outlook."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

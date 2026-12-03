@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+    "title": "Why financial literacy matters for Europe\u2019s future",
+    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+    "published": "2026-12-02",
+    "speaker": "Christine Lagarde",
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Christine Lagarde delivered a keynote at EMERGE Europe 2026 focused on financial literacy, household savings, and investment in Europe. The speech discusses the need to channel EU household savings into productive investments to address Europe's large financing needs and support retirement income. It does not address interest rates, inflation, or the ECB's monetary policy stance.",
+    "stance_rationale": "This speech is not about monetary policy; it concerns financial education, household investment behavior, and the EU Savings and Investments Union agenda. No monetary policy signals are present.",
+    "key_quotes": [
+      "Technology has broadened access to financial products and lowered the costs of investing.",
+      "Less than one-fifth of EU citizens have a high level of financial literacy."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
