@@ -1,0 +1,23 @@
+{
+  "item": {
+    "id": "https://www.newyorkfed.org/newsevents/speeches/2026/ath261204",
+    "title": "Athreya: Ethical Artificial Intelligence: A Macroeconomic Perspective",
+    "url": "https://www.newyorkfed.org/newsevents/speeches/2026/ath261204",
+    "published": "2026-12-04",
+    "speaker": "Athreya",
+    "bank": "Federal Reserve Bank of New York",
+    "region": "US",
+    "source": "nyfed",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Kartik Athreya, Director of Research at the Federal Reserve Bank of New York, delivered a presentation at the University of Virginia Conference on Ethical AI in Business focused on artificial intelligence from a macroeconomic perspective. The speech text provided contains no substantive content beyond the title and administrative details. As such, no monetary policy signals or stances can be identified.",
+    "stance_rationale": "The speech is focused on ethical artificial intelligence rather than monetary policy, and the actual speech content is not available in the provided text.",
+    "key_quotes": [],
+    "text_available": true,
+    "error": null
+  }
+}

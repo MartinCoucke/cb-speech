@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+    "title": "The next decade of the EU\u2019s economic governance framework: the role of independent fiscal institutions (IFIs)",
+    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+    "published": "2026-12-04",
+    "speaker": "Philip R. Lane",
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "ECB Executive Board member Philip Lane spoke at the 10th anniversary of the European Fiscal Board, focusing entirely on the role of independent fiscal institutions (IFIs) in the EU's economic governance framework. The speech covered the historical development of IFIs, their empirical benefits for fiscal discipline and forecast accuracy, and current challenges including election-year fiscal pressures and gaps in IFI resources and independence. No monetary policy topics, interest rate signals, or inflation/growth outlooks were discussed.",
+    "stance_rationale": "This speech is not about monetary policy; it addresses fiscal governance, IFI design, and EU budgetary surveillance. A score of 0 and low confidence are assigned accordingly.",
+    "key_quotes": [
+      "ECB is a steadfast supporter of EFB and IFIs",
+      "2023 Opinion calling for reinforcing role of independent bodies in fiscal surveillance"
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

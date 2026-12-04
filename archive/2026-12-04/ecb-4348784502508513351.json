@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+    "title": "The AI opportunity for the euro area and the ECB",
+    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+    "published": "2026-12-04",
+    "speaker": "Boris Vuj\u010di\u0107",
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 1,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "ECB Vice-President Boris Vuj\u010di\u0107 spoke at the Adopt AI International Summit in Paris, focusing on Europe's AI adoption, strategic autonomy, and the ECB's internal use of AI tools. The speech is primarily about technology and productivity, though it briefly touches on monetary policy actions taken in response to an energy price shock. Only a small portion of the speech addresses the ECB's policy stance directly.",
+    "stance_rationale": "The speech is predominantly about AI and digital transformation rather than monetary policy. The brief monetary policy reference notes two rate hikes in June and September 2026 to counter an energy-driven inflation shock, suggesting a mildly hawkish recent posture, but this is peripheral to the speech's main theme.",
+    "key_quotes": [
+      "we acted in a timely manner, raising our key interest rates in two steps, first in June and then in September, to prevent the energy shock from broadening and developing into a more persistent inflation problem",
+      "The AI build-out is therefore shaping the policy environment in which central banks operate, through two important channels."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

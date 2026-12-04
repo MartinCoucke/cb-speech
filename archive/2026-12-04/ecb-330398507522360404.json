@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_annex~b2d6a0082e.en.pdf",
+    "title": "Slides",
+    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_annex~b2d6a0082e.en.pdf",
+    "published": "2026-12-04",
+    "speaker": null,
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "ECB Vice-President Boris Vuj\u010di\u0107 delivered opening remarks at the Adopt AI 2026 summit focused on artificial intelligence opportunities for the euro area and the ECB. The slides cover topics including AI infrastructure, productivity gains, digital investment trends, and the ECB's internal AI programme. Only one slide briefly references the deposit facility rate, framing past ECB rate actions as a response to energy pass-through risks from AI-driven energy demand.",
+    "stance_rationale": "The speech is not a monetary policy communication; it is primarily about AI adoption, technology strategy, and economic implications of AI for the euro area. The single passing reference to the deposit facility rate does not constitute a monetary policy signal.",
+    "key_quotes": [
+      "ECB acted timely to prevent AI-driven resilience from raising energy pass-through risks",
+      "The AI programme at the European Central Bank"
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
