@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+    "title": "Modernising UK financial markets: from experimentation to adoption \u2212 speech by Andrew Bailey",
+    "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+    "published": "2026-12-07",
+    "speaker": null,
+    "bank": "Bank of England",
+    "region": "UK",
+    "source": "boe",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Bank of England Governor Andrew Bailey spoke at a conference on tokenised financial markets, outlining the UK's Roadmap for transitioning from experimentation to adoption of tokenisation in wholesale financial markets. He highlighted key milestones including the Digital Securities Sandbox, the forthcoming DIGIT digitally native government bond, and plans for a permanent settlement framework by mid-2028. The speech focused on the roles of public and private sectors in building tokenised market infrastructure.",
+    "stance_rationale": "This speech is focused entirely on financial market modernisation, tokenisation, and digital securities infrastructure \u2014 not on monetary policy, interest rates, or the inflation/growth outlook. It is not a monetary policy communication.",
+    "key_quotes": [
+      "The appropriate measure of success is not the number of experiments undertaken, the number of proofs of concept produced, or the novelty of the technology involved. It is whether innovation produces better functioning financial markets.",
+      "The objective is therefore not simply tokenise existing financial markets. It is to combine the opportunities offered by new technology with the characteristics that make financial markets trusted and resilient."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
