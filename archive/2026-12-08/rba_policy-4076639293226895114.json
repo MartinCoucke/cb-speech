@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+    "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+    "published": "2026-12-08",
+    "speaker": null,
+    "bank": "Reserve Bank of Australia",
+    "region": "Australia",
+    "source": "rba_policy",
+    "category": "press_conference"
+  },
+  "rating": {
+    "score": 2,
+    "confidence": "high",
+    "is_monetary_policy": true,
+    "summary": "The Reserve Bank of Australia held the cash rate unchanged at 4.85% at its December 2026 meeting, citing elevated and broadly based inflation driven by Middle East conflict-related commodity prices, AI-driven technology goods inflation, and domestic capacity pressures. The Board acknowledged that financial conditions are already restrictive and weighing on activity, with unemployment rising more than expected, but judged that maintaining restrictive conditions was necessary to return inflation to the 2\u20133% target band by late 2027. The decision was unanimous.",
+    "stance_rationale": "The statement leans modestly hawkish: the Board explicitly judged that financial conditions should 'remain restrictive for a time,' flagged upside risks to inflation expectations, and signalled no near-term easing despite rising unemployment and below-trend growth, indicating a higher-for-longer bias rather than a neutral hold.",
+    "key_quotes": [
+      "The Board is conscious of the period in which inflation has been too high. Given the inflation outlook, the Board judged that it was appropriate for financial conditions to remain restrictive for a time to support the return of inflation to target.",
+      "The Board will continue to do what it considers necessary to bring inflation sustainably back to target."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

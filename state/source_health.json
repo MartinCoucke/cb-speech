@@ -16,8 +16,8 @@
     "match": 0
   },
   "boc": {
-    "raw": 4,
-    "match": 4
+    "raw": 5,
+    "match": 5
   },
   "bis": {
     "raw": 0,
@@ -45,7 +45,7 @@
   },
   "ecb_policy": {
     "raw": 0,
-    "match": 21
+    "match": 22
   },
   "boe_policy": {
     "raw": 0,
@@ -56,8 +56,8 @@
     "match": 0
   },
   "boc_policy": {
-    "raw": 4,
-    "match": 4
+    "raw": 5,
+    "match": 5
   },
   "richmondfed": {
     "raw": 0,
