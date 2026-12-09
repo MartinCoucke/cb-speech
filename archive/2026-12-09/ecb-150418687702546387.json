@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+    "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+    "published": "2026-12-09",
+    "speaker": "Frank Elderson",
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "ECB Executive Board Member Frank Elderson delivered a supervisory-focused speech on the risks and opportunities that AI and quantum computing pose to European banks. The remarks covered competitive disruption from AI, credit risk implications for bank balance sheets, operational and cyber resilience, and the urgency of transitioning to post-quantum cryptography. The speech contains no discussion of interest rates, inflation, the ECB policy stance, or monetary policy tools.",
+    "stance_rationale": "This is a banking supervision speech with no monetary policy content; the score is set to 0 and confidence to low as per the guidelines for non-monetary-policy speeches.",
+    "key_quotes": [
+      "AI is already changing how banks compete. And while we don't know exactly when quantum computing will become a threat to cryptography, our preparations need to start now.",
+      "Cryptography must become something you manage, not something you assume."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
