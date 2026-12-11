@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bancaditalia.it/pubblicazioni/interventi-direttorio/int-dir-2026/20261210-altimari/index.html",
+    "title": "From Knowledge to Innovation: The Role of Finance",
+    "url": "https://www.bancaditalia.it/pubblicazioni/interventi-direttorio/int-dir-2026/20261210-altimari/index.html",
+    "published": "2026-12-10",
+    "speaker": "Sergio Nicoletti Altimari",
+    "bank": "Banca d'Italia",
+    "region": "Europe",
+    "source": "bancaditalia_board",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Sergio Nicoletti Altimari of Banca d'Italia delivered opening remarks at a conference on innovation and finance, focusing on Europe's structural gaps in translating scientific research into economic growth and the role of risk capital markets, venture capital, and EU policy initiatives in bridging those gaps. The speech covers topics such as technology transfer, start-up financing, capital market integration, and European Commission proposals. There is no discussion of monetary policy, interest rates, or the central bank's policy stance.",
+    "stance_rationale": "This speech is entirely about structural economic policy, innovation finance, and European capital market development\u2014not monetary policy. No dovish or hawkish signals are present.",
+    "key_quotes": [
+      "Europe has considerable potential. Its scientific base is strong: nearly one fifth of the STEM publications that rank in the top 10 per cent worldwide in terms of citations are European.",
+      "Public intervention cannot replace private investment. But it can address market failures that prevent socially valuable projects from being tested and mobilize private capital and expertise where markets alone may provide too little of both."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bancaditalia.it/pubblicazioni/interventi-direttorio/int-dir-2026/20261210-scotti/index.html",
+    "title": "Euro digitale e cittadinanza finanziaria",
+    "url": "https://www.bancaditalia.it/pubblicazioni/interventi-direttorio/int-dir-2026/20261210-scotti/index.html",
+    "published": "2026-12-10",
+    "speaker": "Chiara Scotti",
+    "bank": "Banca d'Italia",
+    "region": "Europe",
+    "source": "bancaditalia_board",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Banca d'Italia Deputy Governor Chiara Scotti delivered a speech at the inauguration of the academic year at the Free University of Bolzano, focusing on the digital euro project and financial citizenship. She outlined the rationale for a digital form of central bank money, discussed the recent political agreement on the EU Digital Euro Regulation, and addressed themes of financial inclusion, consumer protection, and financial literacy. The speech did not address interest rates, inflation, or monetary policy stance.",
+    "stance_rationale": "This speech is entirely about the digital euro, payments infrastructure, financial inclusion, and financial education\u2014not about monetary policy, interest rates, or the ECB's policy stance. It is therefore rated as not monetary policy with a neutral score.",
+    "key_quotes": [
+      "L'euro digitale risponde all'esigenza di preservare i vantaggi della moneta pubblica anche nell'economia digitale.",
+      "In un'economia sempre pi\u00f9 digitale, la cittadinanza finanziaria dipende sia dalle opportunit\u00e0 offerte dal sistema sia dalla capacit\u00e0 delle persone di utilizzarle in modo autonomo e consapevole."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
