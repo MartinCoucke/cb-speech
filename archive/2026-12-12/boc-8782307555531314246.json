@@ -1,0 +1,23 @@
+{
+  "item": {
+    "id": "https://www.bankofcanada.ca/multimedia/media-availability-greater-vancouver-board-trade-2026-12-15",
+    "title": "Media Availability: Greater Vancouver Board of Trade",
+    "url": "https://www.bankofcanada.ca/multimedia/media-availability-greater-vancouver-board-trade-2026-12-15/",
+    "published": "2026-12-15",
+    "speaker": null,
+    "bank": "Bank of Canada",
+    "region": "Canada",
+    "source": "boc",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "The speech is a media availability session by a Bank of Canada official at the Greater Vancouver Board of Trade. No speech text is available, making it impossible to assess the content or monetary policy stance. The title alone provides no indication of the topics discussed.",
+    "stance_rationale": "With no speech text available and a title that only references a venue/event, there is insufficient information to determine any monetary policy stance.",
+    "key_quotes": [],
+    "text_available": false,
+    "error": null
+  }
+}

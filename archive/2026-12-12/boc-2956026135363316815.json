@@ -1,0 +1,23 @@
+{
+  "item": {
+    "id": "https://www.bankofcanada.ca/multimedia/speech-greater-vancouver-board-of-trade-2026-12-15",
+    "title": "Speech: Greater Vancouver Board of Trade",
+    "url": "https://www.bankofcanada.ca/multimedia/speech-greater-vancouver-board-of-trade-2026-12-15/",
+    "published": "2026-12-15",
+    "speaker": null,
+    "bank": "Bank of Canada",
+    "region": "Canada",
+    "source": "boc",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "The speech was delivered by an unidentified Bank of Canada official to the Greater Vancouver Board of Trade on December 15, 2026. No text is available, making it impossible to determine the subject matter or policy stance. The title alone provides no indication of monetary policy content.",
+    "stance_rationale": "With no speech text and only a venue name as the title, there is insufficient information to assess any monetary policy stance or directional bias.",
+    "key_quotes": [],
+    "text_available": false,
+    "error": null
+  }
+}
