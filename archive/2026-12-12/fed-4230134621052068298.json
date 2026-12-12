@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+    "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+    "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+    "published": "2026-12-11",
+    "speaker": null,
+    "bank": "Federal Reserve",
+    "region": "US",
+    "source": "fed",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Governor Lisa Cook delivered a speech focused entirely on the Federal Reserve's financial stability analysis framework, announcing a new annual financial stability conference planned for May 2027 and describing an expanded use of scenario analysis to complement the existing vulnerabilities-based approach. The speech discussed enhancements to the Financial Stability Report, engagement with academics and industry, and the distinction between scenario analysis and supervisory stress tests. No monetary policy stance, interest rate guidance, or inflation/employment outlook was discussed.",
+    "stance_rationale": "This speech is not about monetary policy; it concerns financial stability methodology, analytical frameworks, and institutional engagement. A score of 0 and is_monetary_policy=false are appropriate.",
+    "key_quotes": [
+      "While we are in a period of elevated volatility, the financial system remains resilient.",
+      "Scenario analysis refers to asking a set of 'what if' questions that imagine a range of possible futures... Scenarios are not forecasts, and they are not Board positions."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

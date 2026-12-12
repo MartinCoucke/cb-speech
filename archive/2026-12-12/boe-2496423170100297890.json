@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london",
+    "title": "Payments: building connections \u2212 speech by Victoria Cleland",
+    "url": "https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london",
+    "published": "2026-12-11",
+    "speaker": null,
+    "bank": "Bank of England",
+    "region": "UK",
+    "source": "boe",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Victoria Cleland, Senior Advisor to the Governors at the Bank of England, delivered a speech focused on payments infrastructure, interoperability, tokenisation, and cross-border payment connectivity. She discussed the importance of resilience, central bank money as a trusted settlement anchor, and the need for public-private collaboration to advance payments innovation. The speech contains no discussion of interest rates, inflation, or monetary policy stance.",
+    "stance_rationale": "This speech is entirely about payments technology, infrastructure, and regulatory frameworks rather than monetary policy. It does not address interest rates, inflation, or the economic outlook, making it irrelevant for monetary policy scoring.",
+    "key_quotes": [
+      "Innovation, interoperability and security must advance together if we are to maintain trust.",
+      "Innovation brings new possibilities. Connection makes them useful. Trust makes them last."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
