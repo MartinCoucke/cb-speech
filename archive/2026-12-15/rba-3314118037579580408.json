@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html",
+    "title": "Managing Australia\u2019s Official Reserve Assets",
+    "url": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html",
+    "published": "2026-12-15",
+    "speaker": "Christopher Kent",
+    "bank": "Reserve Bank of Australia",
+    "region": "Australia",
+    "source": "rba",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Assistant Governor Christopher Kent delivered a detailed speech explaining the RBA's decision to sell approximately 36 tonnes of gold (roughly half its holdings) and reinvest the A$7.2 billion proceeds in foreign currency, reducing gold's share of the unhedged reserve portfolio to a 10% benchmark. The speech focused on the rationale for managing official reserve assets for safety, liquidity, and diversification, and outlined changes to the benchmark currency allocations including the divestment of Canadian dollar holdings. No commentary on interest rates, inflation, or the economic outlook was provided.",
+    "stance_rationale": "This speech is entirely about reserve asset management and foreign exchange portfolio composition, with no discussion of monetary policy stance, interest rates, or macroeconomic conditions. It is classified as non-monetary-policy content.",
+    "key_quotes": [
+      "Our gold sales did not reflect a view on the prevailing gold price nor its future direction. We sold the gold to keep Australia's reserve assets sufficiently liquid and appropriately diversified.",
+      "Gold will remain a significant asset on our balance sheet and an important part of our policy tool kit."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
