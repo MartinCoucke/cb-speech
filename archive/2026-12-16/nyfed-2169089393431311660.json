@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215",
+    "title": "Williams: Undiscovered Country",
+    "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215",
+    "published": "2026-12-15",
+    "speaker": "Williams",
+    "bank": "Federal Reserve Bank of New York",
+    "region": "US",
+    "source": "nyfed",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 4,
+    "confidence": "high",
+    "is_monetary_policy": true,
+    "summary": "NY Fed President Williams reviews the U.S. economy in 2026, characterized by stronger-than-expected GDP growth (2\u00be\u20133%), a declining unemployment rate to 4%, and sharply elevated inflation at 3\u00be% driven by AI-related demand, tariffs, and energy prices. The FOMC raised the federal funds rate by 25 bps to 4\u20134\u00bc% at its December 9 meeting, and Williams signals further tightening is likely appropriate in 2027, with inflation not expected to return to 2% until 2029. Williams frames inflation as 'much too high' and describes an economy that is 'if anything, strengthening.'",
+    "stance_rationale": "The speech is decidedly hawkish: Williams explicitly endorses a recent rate hike, signals additional tightening in 2027, describes inflation risks as 'tilted to the upside,' and frames price stability as the dominant concern requiring restraint of aggregate demand. The only mild offsets are anchored inflation expectations and balanced labor market, but these do not soften his overall tightening bias.",
+    "key_quotes": [
+      "Simply put, inflation is much too high.",
+      "My outlook is based on an assumption that some further tightening of the stance of policy will likely be appropriate next year to support the achievement of our dual mandate goals."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "item": {
+    "id": "https://www.bankofcanada.ca/2026/12/ai-brings-new-risks-to-financial-stability",
+    "title": "AI brings new risks to financial stability",
+    "url": "https://www.bankofcanada.ca/2026/12/ai-brings-new-risks-to-financial-stability/",
+    "published": "2026-12-15",
+    "speaker": null,
+    "bank": "Bank of Canada",
+    "region": "Canada",
+    "source": "boc",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "This speech appears to focus on the financial stability risks associated with artificial intelligence, as indicated by the title. It does not appear to address monetary policy settings, interest rates, or the economic outlook. The full text is unavailable, limiting a thorough assessment.",
+    "stance_rationale": "The title suggests a financial stability/supervisory topic rather than a monetary policy discussion, so a neutral score of 0 is assigned with is_monetary_policy set to false.",
+    "key_quotes": [],
+    "text_available": false,
+    "error": null
+  }
+}

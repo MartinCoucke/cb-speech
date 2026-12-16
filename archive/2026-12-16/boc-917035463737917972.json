@@ -1,0 +1,23 @@
+{
+  "item": {
+    "id": "https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai",
+    "title": "Financial stability in the age of AI",
+    "url": "https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/",
+    "published": "2026-12-15",
+    "speaker": null,
+    "bank": "Bank of Canada",
+    "region": "Canada",
+    "source": "boc",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "This speech appears to focus on financial stability considerations related to artificial intelligence, based on its title. Financial stability topics are distinct from monetary policy decisions and rate-setting. No speech text is available to confirm the content or draw further conclusions.",
+    "stance_rationale": "The title suggests a financial stability and technology theme rather than a monetary policy stance, so a neutral score of 0 is assigned with low confidence due to unavailable text.",
+    "key_quotes": [],
+    "text_available": false,
+    "error": null
+  }
+}

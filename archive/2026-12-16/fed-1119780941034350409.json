@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+    "title": "Bowman, Introductory Remarks",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+    "published": "2026-12-15",
+    "speaker": null,
+    "bank": "Federal Reserve",
+    "region": "US",
+    "source": "fed",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Vice Chair for Supervision Michelle Bowman delivered introductory remarks at an FSB virtual outreach event focused on regulatory and supervisory modernization principles. The speech covers concepts such as proportionality, forward-looking frameworks, and transparency in policymaking. There is no discussion of interest rates, inflation, economic outlook, or monetary policy stance.",
+    "stance_rationale": "This speech is entirely about regulatory and supervisory modernization in the context of an FSB consultation report, with no monetary policy content whatsoever.",
+    "key_quotes": [
+      "Modernization is the practice of ensuring that regulatory and supervisory frameworks keep pace with developments in the financial system.",
+      "Proportionality and tailoring do not mean weaker supervision or regulation."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
