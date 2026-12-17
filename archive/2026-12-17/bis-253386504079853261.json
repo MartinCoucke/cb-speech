@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bis.org/speeches/20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory",
+    "title": "Introductory remarks - Financial Stability Board outreach event on the Consultation Report for Regulatory and Supervisory Modernisation",
+    "url": "https://www.bis.org/speeches/20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory",
+    "published": "2026-12-15",
+    "speaker": null,
+    "bank": "Federal Reserve",
+    "region": "US",
+    "source": "bis",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Fed Vice Chair for Supervision Michelle Bowman delivered introductory remarks at an FSB virtual outreach event focused on a consultation report covering regulatory and supervisory modernization principles. The speech outlines eight high-level FSB principles including risk-focus, tailoring, forward-looking frameworks, and transparency in policymaking. The remarks are entirely supervisory and regulatory in nature, with no reference to interest rates, inflation, employment, or monetary policy stance.",
+    "stance_rationale": "This speech is not about monetary policy; it concerns regulatory and supervisory modernization at the FSB level. No monetary policy signals are present.",
+    "key_quotes": [
+      "Modernization is not a one-time exercise. It must be a regular practice in which we continually assess and improve our regulatory and supervisory frameworks.",
+      "Proportionality and tailoring do not mean weaker supervision or regulation. Appropriately tailored supervision and regulation accounts for the risks posed by particular institutions."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

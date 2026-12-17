@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "title": "Monetary policy decisions",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "published": "2026-12-17",
+    "speaker": null,
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb_policy",
+    "category": "press_conference"
+  },
+  "rating": {
+    "score": 3,
+    "confidence": "high",
+    "is_monetary_policy": true,
+    "summary": "The ECB Governing Council raised all three key interest rates by 25 basis points at its December 2026 meeting, citing a persistent energy shock driving stronger inflationary pressures and upward revisions to the inflation path. Despite slower economic growth, the Council judged tighter financing conditions necessary to anchor inflation expectations and return inflation to the 2% medium-term target. The statement retains a data-dependent, meeting-by-meeting approach with no pre-commitment to a future rate path.",
+    "stance_rationale": "A 25bp rate hike with upward-revised inflation projections and an acknowledgment that inflation risks remain to the upside signals a clearly hawkish action, though the balanced risk language and data-dependent framing prevent a more extreme score.",
+    "key_quotes": [
+      "The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term.",
+      "Today's decision will help to contain the pass-through from higher energy prices to broader inflation, by contributing to tighter financing conditions and keeping longer-term inflation expectations well anchored."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

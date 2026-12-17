@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+    "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+    "published": "2026-12-16",
+    "speaker": null,
+    "bank": "Federal Reserve",
+    "region": "US",
+    "source": "fed",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 2,
+    "confidence": "medium",
+    "is_monetary_policy": true,
+    "summary": "Governor Bowman discusses the U.S. economic outlook at the Yale CEO Summit, noting that inflation remains elevated at 3.4% core PCE and has been more persistent than expected, prompting the FOMC to raise rates by 25bps to 4\u20134.25%. She identifies 'super intelligence' (SI) investment and energy prices as key cross-currents driving inflation, while acknowledging that labor market conditions do not appear tight and that financial conditions have tightened significantly. She signals a data-dependent, forward-looking approach ahead of the January meeting.",
+    "stance_rationale": "The speech is modestly hawkish: Bowman supported a rate hike and frames upside inflation risks as her primary concern, while also acknowledging that tighter policy could amplify financial vulnerabilities and that energy price declines could quickly bring inflation back to target, tempering the hawkishness somewhat.",
+    "key_quotes": [
+      "Bringing inflation down remains my priority.",
+      "With an improved labor market since last year, I am more focused on upside risks to inflation."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

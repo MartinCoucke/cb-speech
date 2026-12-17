@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy",
+    "title": "Cross currents in the US economy and outlook for monetary policy",
+    "url": "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy",
+    "published": "2026-12-16",
+    "speaker": null,
+    "bank": "Federal Reserve",
+    "region": "US",
+    "source": "bis",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 3,
+    "confidence": "high",
+    "is_monetary_policy": true,
+    "summary": "Fed Vice Chair for Supervision Michelle Bowman discusses the US economic outlook in December 2026, noting that the FOMC just raised the federal funds rate by 25bps to 4\u20134.25%, which she supported. She characterizes inflation as elevated and persistent at 3.4% core PCE, while acknowledging the labor market is not tight and that energy and SI-related price pressures may be transitory. She signals a data-dependent, forward-looking approach and openness to adjusting policy in either direction depending on how inflation and financial conditions evolve.",
+    "stance_rationale": "Bowman supported a rate hike and frames upside inflation risks as her primary concern, while also acknowledging potential downside risks from tighter financial conditions and SI sector vulnerabilities. This yields a moderately hawkish tilt, tempered by her openness to pausing if inflation pressures dissipate.",
+    "key_quotes": [
+      "Bringing inflation down remains my priority.",
+      "With an improved labor market since last year, I am more focused on upside risks to inflation."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

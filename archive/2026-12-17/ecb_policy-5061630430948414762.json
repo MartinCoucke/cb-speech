@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+    "title": "Christine Lagarde, Boris Vuj\u010di\u0107: Monetary policy statement",
+    "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+    "published": "2026-12-17",
+    "speaker": null,
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb_policy",
+    "category": "press_conference"
+  },
+  "rating": {
+    "score": 3,
+    "confidence": "high",
+    "is_monetary_policy": true,
+    "summary": "The ECB Governing Council raised its three key interest rates by 25 basis points at the December 2026 meeting, citing a persistent energy shock driving inflation well above target. Staff projections were revised upward, with headline inflation seen at 3.1% in both 2026 and 2027, while growth risks remain to the downside. The statement maintains a data-dependent, meeting-by-meeting approach with no pre-commitment to a future rate path.",
+    "stance_rationale": "A 25bp rate hike with upwardly revised inflation projections and an acknowledgment that upside inflation risks remain\u2014even if more balanced\u2014signals a clearly hawkish action, though the balanced risk assessment and data-dependent language prevent a more extreme score.",
+    "key_quotes": [
+      "The Governing Council today decided to raise the three key ECB interest rates by 25 basis points.",
+      "While the risks to the inflation outlook are still to the upside, they have become more balanced."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

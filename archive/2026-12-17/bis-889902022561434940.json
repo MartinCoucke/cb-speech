@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
+    "title": "Supervision and regulation",
+    "url": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
+    "published": "2026-12-15",
+    "speaker": null,
+    "bank": "Federal Reserve",
+    "region": "US",
+    "source": "bis",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Vice Chair for Supervision Michelle Bowman testified before the Senate Banking Committee on supervisory and regulatory modernization efforts, covering topics including Basel III capital reforms, stress testing framework updates, the SVB independent review, community banking initiatives, and AI/cyber risk oversight. The speech is focused entirely on supervision and regulation rather than monetary policy, interest rates, or the economic outlook. No discussion of the policy rate, inflation, employment, or the Fed's dual mandate was included.",
+    "stance_rationale": "This speech is not about monetary policy; it addresses bank supervision, capital requirements, and regulatory modernization. A score of 0 and is_monetary_policy=false are appropriate.",
+    "key_quotes": [
+      "We appropriately calibrate our regulatory and supervisory requirements and revisit them on an ongoing basis.",
+      "The result preserves strong capital levels while supporting the banking system's capacity to extend credit and reducing incentives for traditional banking activities to migrate outside the regulated sector."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

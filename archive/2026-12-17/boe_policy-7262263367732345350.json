@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "published": "2026-12-17",
+    "speaker": null,
+    "bank": "Bank of England",
+    "region": "UK",
+    "source": "boe_policy",
+    "category": "press_conference"
+  },
+  "rating": {
+    "score": 2,
+    "confidence": "high",
+    "is_monetary_policy": true,
+    "summary": "The Bank of England's MPC voted 5-4 to hold Bank Rate at 4% in December 2026, with four members preferring an immediate 25bp hike to 4.25%. The Committee noted that CPI inflation stood at 3.6% and was projected to peak at around 4% in mid-2027 due to energy price effects, while acknowledging limited second-round effects so far. The majority judged a back-to-back increase unwarranted but left open the possibility of a further hike as soon as February 2027.",
+    "stance_rationale": "The statement leans modestly hawkish: a substantial minority of four members wanted an immediate rate hike, the Committee signalled a further increase is possible in February, and the overall framing emphasised upside inflation risks, stalled disinflation, and resilient activity. However, the hold decision and limited evidence of second-round effects temper the hawkishness.",
+    "key_quotes": [
+      "A further increase as soon as February is possible, depending on the evidence on inflationary pressures.",
+      "For four members, policy was not sufficiently restrictive, and these members preferred a further 0.25 percentage point increase in Bank Rate at this meeting... The prolonged period of above-target inflation risked influencing wage and price-setting."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
