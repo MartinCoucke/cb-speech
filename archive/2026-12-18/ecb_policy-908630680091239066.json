@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+    "title": "Christine Lagarde, Boris Vuj\u010di\u0107: Monetary policy statement (with Q&A)",
+    "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+    "published": "2026-12-17",
+    "speaker": null,
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb_policy",
+    "category": "press_conference"
+  },
+  "rating": {
+    "score": 3,
+    "confidence": "high",
+    "is_monetary_policy": true,
+    "summary": "The ECB Governing Council raised its three key interest rates by 25 basis points at the December 2026 meeting, citing a persistent energy shock driving headline inflation to 3.1% in 2026-2027 and core inflation above target through 2028. Staff projections were revised upward relative to September, reflecting higher and more prolonged energy prices, euro depreciation, and policy-driven cost increases, while growth projections were modestly upgraded to 1.1% for 2026. The Council maintained a data-dependent, meeting-by-meeting approach and explicitly declined to pre-commit to any particular rate path.",
+    "stance_rationale": "The decision to hike by 25bps with upward-revised inflation projections running above target through 2028 and acknowledgment of second-round effects reflects a clearly hawkish action, though the balanced risk assessment, cautious 'measured approach' language, and uncertainty emphasis temper the signal somewhat.",
+    "key_quotes": [
+      "The Governing Council today decided to raise the three key ECB interest rates by 25 basis points. The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term.",
+      "We will follow a data-dependent and meeting-by-meeting approach to determining the appropriate monetary policy stance... We are not pre-committing to a particular rate path."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}

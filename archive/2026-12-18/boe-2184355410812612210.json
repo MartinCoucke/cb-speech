@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann",
+    "title": "Five reasons for 50 \u2212 speech by Catherine L. Mann",
+    "url": "https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann",
+    "published": "2026-12-18",
+    "speaker": null,
+    "bank": "Bank of England",
+    "region": "UK",
+    "source": "boe",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 5,
+    "confidence": "high",
+    "is_monetary_policy": true,
+    "summary": "MPC member Catherine Mann explains her dissenting votes for larger Bank Rate increases throughout 2026, culminating in a 50bp hike preference in November versus the majority's 25bp. She outlines five research-based reasons: persistent and re-accelerating inflation, non-linear inflation dynamics above a 3-3.5% attentiveness threshold, elevated inflation risk premia, the need to maintain central bank credibility, and evidence that larger rate moves more effectively anchor firm price expectations. Mann argues for an activist, front-loaded tightening strategy given upside risks to inflation from energy and food price shocks linked to the Middle East conflict.",
+    "stance_rationale": "This is an unambiguously hawkish speech: Mann repeatedly dissents in favor of larger rate hikes than the MPC majority, advocates a 'sufficiently restrictive' Bank Rate path, and argues that upside inflation risks warrant earlier and larger tightening even if risks do not fully materialize.",
+    "key_quotes": [
+      "A monetary policymaker must seek to contain the inflation risk premium through a clearly communicated reaction function and a sufficiently restrictive path for Bank Rate.",
+      "If risks to inflation are skewed to the upside, even if these upside risks do not materialize, a tighter monetary policy stance, taken earlier, is warranted relative to the case without such asymmetric risk."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
