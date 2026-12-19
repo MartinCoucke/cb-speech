@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+    "title": "Bowman, Opening Remarks",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+    "published": "2026-12-18",
+    "speaker": null,
+    "bank": "Federal Reserve",
+    "region": "US",
+    "source": "fed",
+    "category": "speech"
+  },
+  "rating": {
+    "score": 0,
+    "confidence": "low",
+    "is_monetary_policy": false,
+    "summary": "Vice Chair for Supervision Michelle Bowman delivered opening remarks at a policy roundtable in Little Rock, Arkansas, focused on community banking, agricultural conditions, and regulatory reform. She highlighted strong economic and banking conditions in Arkansas and discussed recent updates to capital regulations and supervisory practices. The speech contained no discussion of interest rates, inflation, or monetary policy stance.",
+    "stance_rationale": "This speech is entirely focused on banking supervision, regulation, and community banking topics rather than monetary policy. No monetary policy signals were provided.",
+    "key_quotes": [
+      "We are committed to helping Arkansas's community banks, and community banks across the country, continue to serve families, businesses, and the economy.",
+      "updating outdated supervision and regulation so that banks are well positioned to serve their communities and customers while preserving the continued strength, resiliency, and innovative capacity of the banking system."
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
