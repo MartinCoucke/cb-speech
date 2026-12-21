@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+    "title": "The December 2026 monetary policy decision",
+    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+    "published": "2026-12-21",
+    "speaker": "Philip R. Lane",
+    "bank": "ECB",
+    "region": "Europe",
+    "source": "ecb",
+    "category": "speech"
+  },
+  "rating": {
+    "score": -2,
+    "confidence": "medium",
+    "is_monetary_policy": true,
+    "summary": "Philip Lane's December 2026 ECB presentation covers the December Eurosystem staff projections, showing headline HICP elevated at 3.8% Q4-on-Q4 in 2026 (largely energy-driven) before declining toward target by 2029, with real GDP growth modest at around 1.2-1.5%. The \u20acSTR forward curve and Survey of Monetary Analysts data suggest markets anticipate continued gradual rate reductions, with financial conditions easing from earlier tightening. The presentation is primarily a data and projection briefing with limited explicit forward guidance.",
+    "stance_rationale": "The projections show inflation returning to target by end-2029 with services inflation still sticky above 3%, but growth is subdued and financial conditions are loosening. The forward curve sits at the lower end of the neutral rate range, suggesting an easing path is embedded in the baseline, pointing to a mildly dovish posture.",
+    "key_quotes": [
+      "HICP - December projections: Q4 2026 at 3.8, declining to 1.9 by Q4 2029",
+      "The \u20acSTR forward curve (latest) sits near or below the range of ESCB measures of i*"
+    ],
+    "text_available": true,
+    "error": null
+  }
+}
