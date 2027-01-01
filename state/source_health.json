@@ -21,7 +21,7 @@
   },
   "bis": {
     "raw": 0,
-    "match": 8
+    "match": 9
   },
   "nyfed": {
     "raw": 0,
@@ -52,8 +52,8 @@
     "match": 0
   },
   "rba_policy": {
-    "raw": 0,
-    "match": 0
+    "raw": 1,
+    "match": 1
   },
   "boc_policy": {
     "raw": 0,
@@ -68,8 +68,8 @@
     "match": 0
   },
   "kcfed": {
-    "raw": 14,
-    "match": 14
+    "raw": 15,
+    "match": 15
   },
   "bancaditalia_gov": {
     "raw": 0,
